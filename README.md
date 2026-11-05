@@ -11,7 +11,6 @@
 - PyTorch
   - [Fine-tune LLaMA](https://github.com/ImScientist/llama-finetune-bg)
   - [Image segmentation](https://github.com/ImScientist/Object-detection-and-classification)
-  - [Time series forecasting with RNN](https://github.com/ImScientist/Time-series-prediction-rnn)
 - LightGBM:
   - [Probabilistic prediction of trip travel times with LighGBM + Dask](https://github.com/ImScientist/probabilistic-forecasting-travel-time-lightgbm)
 - Other
