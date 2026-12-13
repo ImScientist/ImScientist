@@ -9,6 +9,7 @@
   - [Probabilistic prediction of trip travel times](https://github.com/ImScientist/probabilistic-forecasting-travel-time)
   - [I love tensorflow probability](https://github.com/ImScientist/ilovetfp)
 - PyTorch
+  - [Train a Prior-data fitted network (PFN)](https://github.com/ImScientist/pfn_101) 
   - [Fine-tune LLaMA](https://github.com/ImScientist/llama-finetune-bg)
   - [Image segmentation](https://github.com/ImScientist/Object-detection-and-classification)
 - LightGBM:
